@@ -41,7 +41,7 @@ spec:
         memory: "512Mi"
         cpu: "500m"
   - name: terraform
-    image: docker.io/hashicorp/terraform:latest
+    image: docker.io/hashicorp/terraform:1.17.3
     command: ['sleep', '3600']
     resources:
       requests:
