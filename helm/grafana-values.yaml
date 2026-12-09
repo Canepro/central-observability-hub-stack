@@ -21,7 +21,7 @@ deploymentStrategy:
 
 image:
   repository: grafana/grafana
-  tag: 12.3.0  # Pin for controlled upgrades
+  tag: 12.4.17  # Pin for controlled upgrades
   pullPolicy: IfNotPresent
 
 # Persistence (E1: emptyDir to free 50GB for Jenkins on OKE; dashboards provisioned from git)
