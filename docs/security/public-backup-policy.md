@@ -12,7 +12,8 @@ names in YAML and JSON, plus nested `backups/raw/` directories. Forced adds
 can bypass ignores. Existing dashboard files remain tracked.
 
 `Gitleaks new changes` checks the incoming PR or push range independently of
-old findings. If a push base is missing or not an ancestor, or this is a new branch/manual run,
+old findings. A new or rewritten branch is scanned from where it left the default branch.
+If a push to the default branch or a tag has no usable base, or this is a manual run,
 it scans all history reachable from the tip and may report historical
 findings. Non-default branch/tag pushes use `Gitleaks ref changes`, and
 manual runs use `Gitleaks manual audit`, so their historical fallback status
